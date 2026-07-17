@@ -1,0 +1,6 @@
+{
+  "name": "矩石阵机构版",
+  "description": "面向B端经纪人、店长和集团品牌的资产处置、客户报备与线上智能分佣管理小程序，提供全网法拍/债权资产检索、私域C端客户保护、AI专属销售海报生成和分级分佣结算功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
